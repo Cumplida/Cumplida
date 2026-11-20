@@ -39,9 +39,8 @@ presenta sin su aprobación.**
   [Para agentes](https://cumplida.com/agentes) · [Seguridad](https://cumplida.com/security) ·
   [Precios](https://cumplida.com/precios)
 
-**Audite a un cliente:** prueba de 30 días, sin tarjeta y con Cumplida completa, en [cumplida.com](https://cumplida.com).
-Al terminar la prueba sin contratar, el despacho conserva un contribuyente gratis sin límite de tiempo
-([precios](https://cumplida.com/precios)).
+**Audite un contribuyente sin costo** en [cumplida.com](https://cumplida.com): un contribuyente sin costo, sin límite
+de tiempo; después, 14 días para toda la cartera, sin tarjeta ([precios](https://cumplida.com/precios)).
 
 Contacto: hola@cumplida.com · Soporte: soporte@cumplida.com · Legal: legal@cumplida.com
 
