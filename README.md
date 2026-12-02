@@ -1,65 +1,54 @@
 <p align="center">
-  <img src="icon-512.png" alt="Cumplida" width="88" height="88">
+  <a href="https://cumplida.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="marca/logo-oscuro.svg">
+      <img src="marca/logo-claro.svg" alt="Cumplida" width="200">
+    </picture>
+  </a>
 </p>
-
-<h1 align="center">Cumplida</h1>
 
 <p align="center">
-  Auditoría fiscal continua de toda la cartera, para despachos contables y firmas de fiscalistas en México.<br>
-  <a href="https://cumplida.com">cumplida.com</a> · Zapopan, Jalisco, México
+  Software de auditoría y cumplimiento fiscal para despachos contables de México.<br>
+  Aquí publica sus herramientas, datos y conectores abiertos, con su fundamento y su fuente oficial.
 </p>
 
-Cumplida es un software de auditoría y cumplimiento fiscal. Con la e.firma de cada contribuyente descarga del SAT sus
-CFDI y lo que obra en poder de la autoridad, y concilia durante el día los CFDI, las declaraciones, los acuses y los
-pagos de toda la cartera. Vigila el buzón tributario, la constancia de situación fiscal y la opinión de cumplimiento
-32-D, y coteja cada proveedor contra los listados del artículo 69-B del CFF. Las cifras las calcula un motor de reglas
-en código. Integra la materialidad de cada operación, simula la revisión de la autoridad y prepara la defensa del acto
-con los plazos contados, los precedentes vigentes y cada cita verificada.
+<p align="center">
+  <a href="https://cumplida.com">cumplida.com</a> ·
+  <a href="https://cumplida.com/biblioteca">Biblioteca fiscal</a> ·
+  <a href="https://cumplida.com/herramientas">Calculadoras fiscales</a> ·
+  <a href="https://cumplida.com/conectores">Conectores</a> ·
+  <a href="https://cumplida.com/precios">Precios</a>
+</p>
 
-No lleva la contabilidad ni factura: trabaja junto al sistema contable del despacho. **El contador aprueba; nada se
-presenta sin su aprobación.**
+## Herramientas abiertas
 
-## Repositorios
+### Contadores y fiscalistas
 
-| Repositorio | Qué es |
-| --- | --- |
-| [**biblioteca-fiscal-mcp**](https://github.com/Cumplida/biblioteca-fiscal-mcp) | La Biblioteca fiscal de Cumplida · edición abierta: ley fiscal y jurisprudencia de México por MCP, gratuita, sin cuenta y de sólo lectura (`https://mcp.cumplida.com/mcp`). |
-| [**conector-del-despacho**](https://github.com/Cumplida/conector-del-despacho) | El conector privado del despacho: la cartera conciliada contra el SAT, sus cifras y sus casos, en Claude, ChatGPT u otro cliente MCP, con la cuenta de cada persona. |
-| [**datos-fiscales-mx**](https://github.com/Cumplida/datos-fiscales-mx) | Datos fiscales abiertos de fuente oficial, en JSON y CSV, con su fuente y su fecha. |
+- **[Validador de RFC y CURP](https://cumplida.github.io/rfc-mx/)** — Valida el RFC y la CURP con su dígito verificador y explica por qué no son válidos. En su navegador, sin instalar nada. Código: [rfc-mx](https://github.com/Cumplida/rfc-mx).
+- **[Días hábiles fiscales](https://cumplida.github.io/dias-habiles-fiscales/)** — Cuenta plazos fiscales en días hábiles conforme al artículo 12 del CFF, con los días inhábiles del SAT. En su navegador, sin instalar nada. Código: [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales).
+- **[Recargos y actualización](https://cumplida.github.io/recargos-y-actualizacion/)** — Calcula la actualización y los recargos de una contribución pagada tarde (CFF 17-A y 21). En su navegador, sin instalar nada. Código: [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion).
+- **[datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx)** — Datos fiscales de fuente oficial en JSON y CSV: Plan Maestro 2026, INPC, tasas de recargos y tarifa del RESICO.
 
-## Para leer
+### Quienes trabajan con asistentes de inteligencia artificial
 
-- [Qué hace Cumplida](https://cumplida.com/que-hace-cumplida)
-- [Metodología](https://cumplida.com/metodologia): del dato del SAT al entregable verificado.
-- [Criterios de auditoría del SAT](https://cumplida.com/criterios-de-auditoria-del-sat): las once conductas del Plan
-  Maestro 2026 por las que el SAT programa principalmente sus auditorías.
-- [Informe de ejemplo](https://cumplida.com/informe-de-ejemplo): el tablero y el informe en PDF que recibe el despacho
-  al auditar a un contribuyente, con datos ficticios.
-- [Biblioteca fiscal](https://cumplida.com/biblioteca) · [Conectores](https://cumplida.com/conectores) ·
-  [Para agentes](https://cumplida.com/agentes) · [Seguridad](https://cumplida.com/security) ·
-  [Precios](https://cumplida.com/precios)
+- **[biblioteca-fiscal-mcp](https://github.com/Cumplida/biblioteca-fiscal-mcp)** — Ley fiscal y jurisprudencia de México por MCP, vigentes a una fecha y listas para citar. Sin cuenta, sólo lectura.
 
-**Audite un contribuyente sin costo** en [cumplida.com](https://cumplida.com): un contribuyente sin costo, sin límite
-de tiempo; después, 14 días para toda la cartera, sin tarjeta ([precios](https://cumplida.com/precios)).
+### Quienes programan
 
-Contacto: hola@cumplida.com · Soporte: soporte@cumplida.com · Legal: legal@cumplida.com
+- [rfc-mx](https://github.com/Cumplida/rfc-mx), [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales) y [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion): paquetes de JavaScript y Python sin dependencias, con línea de comandos y la misma batería de pruebas en los dos lenguajes.
+- [datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx): los insumos en JSON y CSV, cada registro con su fuente oficial y su fecha.
 
----
+Cada repositorio cita la disposición que aplica con su fecha y su publicación en el DOF, dice qué no hace y trae sus
+pruebas. El código se publica con licencia MIT y los datos con licencia CC BY 4.0.
 
-### English
+## Sobre Cumplida
 
-**Cumplida** is in-depth, continuous tax audit of the entire client portfolio, with the support for every difference
-and the defense of every case, for accounting and tax firms in Mexico. It downloads each taxpayer's invoices (CFDI)
-from the SAT with their e.firma, reconciles invoices, returns, filing receipts and payments across the portfolio,
-watches the tax mailbox and the compliance opinion, checks suppliers against the article 69-B lists, and prepares the
-defense of an authority act with deadlines counted, case law in force and every citation verified. Figures come from a
-rules engine in code. It does not keep the books or issue invoices; the accountant approves, and nothing is filed
-without that approval.
+Cumplida es software de auditoría y cumplimiento fiscal para despachos contables de México. Con la e.firma de cada cliente descarga del SAT sus CFDI y declaraciones y los concilia todos los días para decirle al despacho qué falta, qué no cuadra y qué riesgo tiene. Trabaja junto al sistema contable del despacho; el contador aprueba y nada se presenta sin su aprobación.
 
-- [Cumplida Tax Library — Open Edition](https://github.com/Cumplida/biblioteca-fiscal-mcp): Mexican tax law and case
-  law over MCP, free, no account, read-only.
-- [Firm connector](https://github.com/Cumplida/conector-del-despacho): the firm's portfolio in Claude or ChatGPT, with
-  each person's Cumplida account.
-- [Open tax data](https://github.com/Cumplida/datos-fiscales-mx): official-source datasets in JSON and CSV.
-- Site: [cumplida.com/en](https://cumplida.com/en) · For agents: [cumplida.com/en/agents](https://cumplida.com/en/agents)
-  · Contact: hola@cumplida.com
+[Qué hace Cumplida](https://cumplida.com/que-hace-cumplida) · [Metodología](https://cumplida.com/metodologia) ·
+[Para agentes de inteligencia artificial](https://cumplida.com/agentes) · [Seguridad](https://cumplida.com/security) ·
+[Precios](https://cumplida.com/precios)
+
+Contacto: [hola@cumplida.com](mailto:hola@cumplida.com) · Soporte: [cumplida.com/soporte](https://cumplida.com/soporte)
+
+<sub>Cumplida · Zapopan, Jalisco, México</sub>
