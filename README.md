@@ -36,6 +36,8 @@
 ### Quienes trabajan con asistentes de inteligencia artificial
 
 - **[biblioteca-fiscal-mcp](https://github.com/Cumplida/biblioteca-fiscal-mcp)** — Ley fiscal y jurisprudencia de México por MCP, vigentes a una fecha y listas para citar. Sin cuenta, sólo lectura.
+- **[herramientas-fiscales-mcp](https://github.com/Cumplida/herramientas-fiscales-mcp)** — Servidor MCP local para su asistente de inteligencia artificial: valida RFC y CURP, cuenta plazos en días hábiles, calcula recargos, lee CFDI, cruza el 69-B y calcula ISR de sueldos, aguinaldo y finiquito, con su fundamento.
+- **[skills-fiscales-mx](https://github.com/Cumplida/skills-fiscales-mx)** — Skills para Claude: consulta de ley fiscal con la versión vigente a la fecha del hecho, explicar un CFDI, contar un plazo fiscal y revisar proveedores en el 69-B.
 
 ### Quienes programan
 
