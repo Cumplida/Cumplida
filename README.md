@@ -31,6 +31,7 @@
 - **[Tablas e indicadores fiscales de México](https://cumplida.github.io/datos-fiscales-mx/)** y **[Calendario fiscal 2027](https://cumplida.github.io/datos-fiscales-mx/calendario.html)** — Datos fiscales de fuente oficial en JSON, CSV y Excel: tarifas del ISR y del RESICO, UMA, salarios mínimos, INPC, recargos, cuotas del IMSS y el calendario fiscal 2027. Datos: [datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx).
 - **[¿Algún proveedor suyo está en el 69-B?](https://cumplida.github.io/listas-69b-mx/)** — Las listas de los artículos 69 y 69-B del CFF publicadas por el SAT, normalizadas y con historial. En su navegador, sin instalar nada. Código: [listas-69b-mx](https://github.com/Cumplida/listas-69b-mx).
 - **[XML a Excel](https://cumplida.github.io/xml-a-excel/)** — Convierte los XML de sus CFDI, sueltos o en ZIP, en un Excel ordenado, sin subir nada a ningún servidor. En su navegador, sin instalar nada. Código: [xml-a-excel](https://github.com/Cumplida/xml-a-excel).
+- **[Plantillas fiscales para contadores](https://cumplida.github.io/plantillas-fiscales-mx/)** — Papeles de trabajo y calendarios fiscales en Excel, con sus fórmulas y su fundamento. Se descargan y se abren en Excel, LibreOffice o Google Sheets. Código: [plantillas-fiscales-mx](https://github.com/Cumplida/plantillas-fiscales-mx).
 
 ### Quienes trabajan con asistentes de inteligencia artificial
 
