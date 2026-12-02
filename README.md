@@ -27,7 +27,9 @@
 - **[Validador de RFC y CURP](https://cumplida.github.io/rfc-mx/)** — Valida el RFC y la CURP con su dígito verificador y explica por qué no son válidos. En su navegador, sin instalar nada. Código: [rfc-mx](https://github.com/Cumplida/rfc-mx).
 - **[Días hábiles fiscales](https://cumplida.github.io/dias-habiles-fiscales/)** — Cuenta plazos fiscales en días hábiles conforme al artículo 12 del CFF, con los días inhábiles del SAT. En su navegador, sin instalar nada. Código: [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales).
 - **[Recargos y actualización](https://cumplida.github.io/recargos-y-actualizacion/)** — Calcula la actualización y los recargos de una contribución pagada tarde (CFF 17-A y 21). En su navegador, sin instalar nada. Código: [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion).
-- **[datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx)** — Datos fiscales de fuente oficial en JSON y CSV: Plan Maestro 2026, INPC, tasas de recargos y tarifa del RESICO.
+- **[Tablas e indicadores fiscales de México](https://cumplida.github.io/datos-fiscales-mx/)** y **[Calendario fiscal 2027](https://cumplida.github.io/datos-fiscales-mx/calendario.html)** — Datos fiscales de fuente oficial en JSON, CSV y Excel: tarifas del ISR y del RESICO, UMA, salarios mínimos, INPC, recargos, cuotas del IMSS y el calendario fiscal 2027. Datos: [datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx).
+- **[¿Algún proveedor suyo está en el 69-B?](https://cumplida.github.io/listas-69b-mx/)** — Las listas de los artículos 69 y 69-B del CFF publicadas por el SAT, normalizadas y con historial. En su navegador, sin instalar nada. Código: [listas-69b-mx](https://github.com/Cumplida/listas-69b-mx).
+- **[XML a Excel](https://cumplida.github.io/xml-a-excel/)** — Convierte los XML de sus CFDI, sueltos o en ZIP, en un Excel ordenado, sin subir nada a ningún servidor. En su navegador, sin instalar nada. Código: [xml-a-excel](https://github.com/Cumplida/xml-a-excel).
 
 ### Quienes trabajan con asistentes de inteligencia artificial
 
@@ -35,8 +37,8 @@
 
 ### Quienes programan
 
-- [rfc-mx](https://github.com/Cumplida/rfc-mx), [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales) y [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion): paquetes de JavaScript y Python sin dependencias, con línea de comandos y la misma batería de pruebas en los dos lenguajes.
-- [datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx): los insumos en JSON y CSV, cada registro con su fuente oficial y su fecha.
+- [rfc-mx](https://github.com/Cumplida/rfc-mx), [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales), [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion) y [cfdi-lector](https://github.com/Cumplida/cfdi-lector): paquetes de JavaScript y Python sin dependencias, con línea de comandos y la misma batería de pruebas en los dos lenguajes.
+- [datos-fiscales-mx](https://github.com/Cumplida/datos-fiscales-mx) y [listas-69b-mx](https://github.com/Cumplida/listas-69b-mx): los insumos en JSON y CSV, cada registro con su fuente oficial y su fecha.
 
 Cada repositorio cita la disposición que aplica con su fecha y su publicación en el DOF, dice qué no hace y trae sus
 pruebas. El código se publica con licencia MIT y los datos con licencia CC BY 4.0.
